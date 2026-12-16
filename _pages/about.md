@@ -13,6 +13,8 @@ My name is Gufeng Yu and I am from Yueyang in Hunan Province, China. I'm current
 
 My research interest is **AI for Science**, with a specific focus on the application of AI in biochemistry and organic chemistry. Previously, my work centered on areas such as the reconstruction of gene regulatory networks and the chemical reaction prediction. Currently, I am concentrating on using generative models for the design of complex functional molecules and the analysis of intricate biomolecular dynamics. A key example of this is the *de novo* design of peptides within the immune system.
 
+**🔍 I am seeking research internships in AI/ML, especially in AI-driven drug discovery, protein/peptide design, and generative modeling. Please feel free to [reach out](mailto:jm5820zz@sjtu.edu.cn)!**
+
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-AI%20for%20Science-blue?style=flat-square" alt="AI for Science">
   <img src="https://img.shields.io/badge/Field-Computational%20Biology-brightgreen?style=flat-square" alt="Computational Biology">
