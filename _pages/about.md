@@ -49,21 +49,25 @@ My research interest is **AI for Science**, with a specific focus on the applica
 
 (#equal contribution, *corresponding)
 
-1. **EPIC: multi-objective guided diffusion for epitope design in TCR-pMHC complexes**  
+1. **EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design**  
+   **Gufeng Yu#**, Letian Chen#, Zhenran Xiao, Junkun Guo, Francesca Grisoni, Yang Yang*  
+   **KDD 2027**
+
+2. **EPIC: multi-objective guided diffusion for epitope design in TCR-pMHC complexes**  
    Yueshan Huang#, **Gufeng Yu#**, Letian Chen#, Haoyang Luan, Yang Yang*  
    ***Bioinformatics***, 2026, 42(6): btag358.  
    [[Paper]](https://doi.org/10.1093/bioinformatics/btag358)
 
-2. **EpiCoCo: De Novo Epitope Generation via MHC-Context Co-Modeling and Contrastive Affinity Guidance**  
+3. **EpiCoCo: De Novo Epitope Generation via MHC-Context Co-Modeling and Contrastive Affinity Guidance**  
    Haoyang Luan#, **Gufeng Yu#**, Letian Chen#, Zhenran Xiao, Yueshan Huang, Junkun Guo, Yang Yang*  
    **ICML 2026**
 
-3. **Clc-db: an open-source online database of chiral ligands and catalysts**  
+4. **Clc-db: an open-source online database of chiral ligands and catalysts**  
    **Gufeng Yu#**, Kaiwen Yu#, Xi Wang#, Chenxi Zhang, Yicong Luo, Xiaohong Huo\*, Yang Yang*  
    ***Journal of Cheminformatics***, 2025, 17(1): 1–12.  
    [[Paper]](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-025-00991-9)
 
-4. **Machine Learning for Reaction Performance Prediction in Allylic Substitution Enhanced by Automatic Extraction of a Substrate-Aware Descriptor**  
+5. **Machine Learning for Reaction Performance Prediction in Allylic Substitution Enhanced by Automatic Extraction of a Substrate-Aware Descriptor**  
    **Gufeng Yu#**, Xi Wang#, Yicong Luo, Guanlin Li, Rui Ding, Runhan Shi, Xiaohong Huo\*, Yang Yang*  
    ***Journal of Chemical Information and Modeling***, 2025, 65(1): 312–325.  
    [[Paper]](https://pubs.acs.org/doi/10.1021/acs.jcim.4c02120)
