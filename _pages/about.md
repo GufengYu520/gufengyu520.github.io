@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 
-My name is Gufeng Yu and I am from Yueyang in Hunan Province, China. I'm currently a Ph.D. candidate at the [School of Computer Science](https://www.cs.sjtu.edu.cn/index.aspx), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), advised by [Prof. Yang Yang](https://www.cs.sjtu.edu.cn/jiaoshiml/yangyang.html). And I'm now a visiting PhD student at the [Stratingh Institute for Chemistry](https://www.rug.nl/research/stratingh/) of [University of Groningen](https://www.rug.nl/) and [Institute for Complex Molecular Systems](Institute for Complex Molecular Systems) of [Eindhoven University of Technology](https://www.tue.nl/), collaborating with Profs [Robert Pollice](https://pollicegroup.web.rug.nl/) and [Francesca Grisoni](https://molecularmachinelearning.com/). I obtained my Bachelor's degree from School of Life Sciences and Biotechnology, Shanghai Jiao Tong University in 2023.
+My name is Gufeng Yu and I am from Yueyang in Hunan Province, China.  I'm currently a dual-degree Ph.D. candidate at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/) and the [University of Groningen](https://www.rug.nl/). I am advised by [Prof. Yang Yang](https://www.cs.sjtu.edu.cn/jiaoshiml/yangyang.html) in SJTU's [School of Computer Science](https://www.cs.sjtu.edu.cn/index.aspx) and work with [Prof. Robert Pollice](https://pollicegroup.web.rug.nl/) at the [Stratingh Institute for Chemistry](https://www.rug.nl/research/stratingh/). I am also a visiting Ph.D. student at the [Institute for Complex Molecular Systems](https://www.tue.nl/en/research/institutes/institute-for-complex-molecular-systems), [Eindhoven University of Technology](https://www.tue.nl/), collaborating with [Prof. Francesca Grisoni](https://molecularmachinelearning.com/). I obtained my Bachelor's degree from School of Life Sciences and Biotechnology, Shanghai Jiao Tong University in 2023.
 
 My research interest is **AI for Science**, with a specific focus on the application of AI in biochemistry and organic chemistry. Previously, my work centered on areas such as the reconstruction of gene regulatory networks and the chemical reaction prediction. Currently, I am concentrating on using generative models for the design of complex functional molecules and the analysis of intricate biomolecular dynamics. A key example of this is the *de novo* design of peptides within the immune system.
 
@@ -20,8 +20,9 @@ My research interest is **AI for Science**, with a specific focus on the applica
   <img src="https://img.shields.io/badge/Field-Computational%20Biology-brightgreen?style=flat-square" alt="Computational Biology">
   <img src="https://img.shields.io/badge/Field-Computational%20Chemistry-orange?style=flat-square" alt="Computational Chemistry">
   <img src="https://img.shields.io/badge/Method-Generative%20Models-ff69b4?style=flat-square" alt="Generative Models">
-  <img src="https://img.shields.io/badge/Method-Diffusion%20Models-purple?style=flat-square" alt="Diffusion Models">
+  <img src="https://img.shields.io/badge/Method-LLM-purple?style=flat-square" alt="LLM">
 </p>
+
 
 
 
@@ -29,7 +30,7 @@ My research interest is **AI for Science**, with a specific focus on the applica
 
 ## 📰 Recent News
 
-- **Nov. 2026** — EpiFlow has been accepted by KDD 2026! 🎉
+- **Nov. 2026** — EpiFlow has been accepted by KDD 2027! 🎉
 - **Jun. 2026** — GENIE has been accepted by IEEE Transactions on Computational Biology and Bioinformatics! 🎉
 - **May 2026** — EPIC has been accepted by Bioinformatics! 🎉
 - **May 2026** — EpiCoCo has been accepted by ICML 2026! 🎉
@@ -79,7 +80,9 @@ My research interest is **AI for Science**, with a specific focus on the applica
 ## 👨‍🏫 Services
 
 - **Teaching Assistant (TA):** Intelligent Algorithms for Science CS7357 \| Fall 2025, Shanghai Jiao Tong University
-- **Reviewer:** *Journal of Chemical Information and Modeling*, *Journal of Cheminformatics*, *npj Computational Materials*, *Communications Chemistry*
+- **Reviewer:** 
+  - **Journal:** *Journal of Chemical Information and Modeling*, *Journal of Cheminformatics*, *npj Computational Materials*, *Communications Chemistry*
+  - **Conference:** ICLR, CVPR
 
 ---
 
