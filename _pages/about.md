@@ -43,7 +43,8 @@ My research interest is **AI for Science**, with a specific focus on the applica
 ## 🎓 Education
 
 - **Ph.D.** in Computer Science and Technology, Shanghai Jiao Tong University, 2023–Present
-- **Visiting Ph.D.**, University of Groningen & Eindhoven University of Technology, 2026.11-Present
+- **Ph.D.** in Computational Chemistry, University of Groningen, 2023–Present
+- **Visiting Ph.D.**, Eindhoven University of Technology, 2026.11-Present
 - **B.S.** in Biotechnology (Bioinformatics), Shanghai Jiao Tong University, 2019–2023
 
 ---
@@ -82,7 +83,7 @@ My research interest is **AI for Science**, with a specific focus on the applica
 - **Teaching Assistant (TA):** Intelligent Algorithms for Science CS7357 \| Fall 2025, Shanghai Jiao Tong University
 - **Reviewer:** 
   - **Journal:** *Journal of Chemical Information and Modeling*, *Journal of Cheminformatics*, *npj Computational Materials*, *Communications Chemistry*
-  - **Conference:** ICLR, CVPR
+  - **Conference:** ICLR, CVPR, KDD
 
 ---
 
