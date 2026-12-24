@@ -12,6 +12,7 @@ You can also find my articles on my [Google Scholar profile](https://scholar.goo
 1. **ChiVI: Plug-and-Play Chirality Injection via Signed-Volume Features for Molecular Foundation Models**  
    Runhan Shi#, Yi Jiang#, **Gufeng Yu**, Letian Chen, Zhicheng Zhang, Yang Yang*  
    **AAAI 2027**
+   [[Paper]](https://arxiv.org/abs/2612.19982)
 2. **EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design**  
    **Gufeng Yu#**, Letian Chen#, Zhenran Xiao, Junkun Guo, Francesca Grisoni, Yang Yang*  
    **KDD 2027**
@@ -32,6 +33,7 @@ You can also find my articles on my [Google Scholar profile](https://scholar.goo
 7. **Learning Molecular Chirality via Chiral Determinant Kernels**  
    Runhan Shi, Zhicheng Zhang, Letian Chen, **Gufeng Yu**, Yang Yang*  
    **ICLR 2026**
+   [[Paper]](https://arxiv.org/abs/2602.07415)
 8. **A unifying geometric framework for computational representation of stereoisomers based on mixed product**  
    Runhan Shi#, Chi Zhang#, **Gufeng Yu**, Xiaohong Huo, Yang Yang*  
    ***Cell Reports Physical Science***, 2026, 7(1): 103065.  
@@ -39,14 +41,15 @@ You can also find my articles on my [Google Scholar profile](https://scholar.goo
 9. **RTMol: Rethinking Molecule-text Alignment in a Round-trip View**  
    Letian Chen#, Runhan Shi#, **Gufeng Yu**, Yang Yang*  
    **AAAI 2026**  
-   [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/36966)
+   [[Paper]](https://arxiv.org/abs/2511.12135)
 10. **Reaction Prediction via Interaction Modeling of Symmetric Difference Shingle Sets**  
-   Runhan Shi, Letian Chen, **Gufeng Yu**, Yang Yang*  
-   **NeurIPS 2025**
+    Runhan Shi, Letian Chen, **Gufeng Yu**, Yang Yang*  
+    **NeurIPS 2025**
+    [[Paper]](https://arxiv.org/abs/2511.06356)
 11. **ChiralCat: Molecular chirality classification with enhanced spatial representation using learnable queries**  
-       Yichuan Peng#, **Gufeng Yu#**, Runhan Shi, Letian Chen, Xi Wang, Wenjie Du, Xiaohong Huo, Yang Yang*  
-       ***Artificial Intelligence Chemistry***, 2025, 3(2): 100091.  
-       [[Paper]](https://doi.org/10.1016/j.aichem.2025.100091)
+    Yichuan Peng#, **Gufeng Yu#**, Runhan Shi, Letian Chen, Xi Wang, Wenjie Du, Xiaohong Huo, Yang Yang*  
+    ***Artificial Intelligence Chemistry***, 2025, 3(2): 100091.  
+    [[Paper]](https://doi.org/10.1016/j.aichem.2025.100091)
 12. **Clc-db: an open-source online database of chiral ligands and catalysts**  
     **Gufeng Yu#**, Kaiwen Yu#, Xi Wang#, Chenxi Zhang, Yicong Luo, Xiaohong Huo\*, Yang Yang*  
     ***Journal of Cheminformatics***, 2025, 17(1): 1-12.  
